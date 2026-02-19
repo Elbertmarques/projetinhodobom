@@ -1,0 +1,74 @@
+body {
+  background-color: #1e1e2f;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+.formulario {
+  background-color: #2a2a40;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.imagem-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 120px;
+  height: 120px;
+  border: 2px solid gold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagem-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: gold;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: orange;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabela th,
+.tabela td {
+  border: 1px solid white;
+  padding: 8px;
+  text-align: center;
+}
+
+.tabela tr:hover {
+  background-color: #333;
+}
